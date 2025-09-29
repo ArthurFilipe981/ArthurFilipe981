@@ -21,6 +21,10 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original-wordmark.svg" height="40" alt="sqlite logo"  />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="40" alt="mysql logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" height="40" alt="mongodb logo"  />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg" height="40" alt="docker logo"  />
@@ -35,7 +39,7 @@
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ArthurFilipe981&hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=gotham&locale=pt-br&hide_border=false&order=1" height="155" alt="stats graph"  />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ArthurFilipe981&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gotham&hide_border=true&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=ArthurFilipe981&locale=pt-br&mode=daily&theme=gotham&hide_border=false&border_radius=15&order=3" height="150" alt="streak graph"/>
+  <img src="https://streak-stats.demolab.com?user=ArthurFilipe981&locale=pt-br&mode=daily&theme=gotham&hide_border=false&border_radius=15&order=3" height="150" alt="streak graph"  />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArthurFilipe981&radius=16&theme=gotham&area=true&order=5&bg_color=0000" height="300" alt="activity-graph graph"  />
 </div>
 
